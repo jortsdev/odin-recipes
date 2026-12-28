@@ -1,5 +1,7 @@
 # odin-recipes
 
-This is my first project via The Odin Project. This project is a recipe website to revise my HTML Skills.
+This is my first project via The Odin Project. 
 
-- jortsdev
+Contains three recipes from Allrecipes: lobster mac and cheese, spicy Korean fried chicken, and pumpkin waffles.
+
+jortsdev
